@@ -550,7 +550,7 @@ class BaseState:
 
 
 class FSMPromptEngine(BasePromptEngine):
-    rgx_plus = re.compile(r"\++")
+    rgx_plus = re.compile(r"\+{3,}")
 
     def __init__(self, **kwargs):
         self.initial_state: BaseState = kwargs.pop("initial_state")
